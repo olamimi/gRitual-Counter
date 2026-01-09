@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const count = getRandomCount(200, 1500);
 
         // Display result in overlay
-        resultMessage.innerHTML = `Congratulations, you’ve said gritual <span style="color: #ffeb3b">${count}</span> amount of times.`;
+        resultMessage.innerHTML = `Congratulations, you’ve said gRitual <span style="color: #ffeb3b">${count}</span> times.`;
         
         // Show overlay
         overlay.classList.remove('hidden');
